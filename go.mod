@@ -3,7 +3,7 @@ module go.followtheprocess.codes/build
 go 1.26
 
 require (
-	go.followtheprocess.codes/snapshot v1.0.0
+	go.followtheprocess.codes/snapshot v1.1.0
 	go.followtheprocess.codes/test v1.4.0
 )
 
