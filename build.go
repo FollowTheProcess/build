@@ -1,5 +1,5 @@
 // Package build provides a simple mechanism for getting at debug.BuildInfo in a more ergonomic way.
-package build // import "go.followtheprocess.codes/build"
+package build
 
 import (
 	"fmt"
@@ -20,8 +20,6 @@ const (
 )
 
 // BuildInfo contains the build information of a Go binary.
-//
-
 type BuildInfo struct {
 	Main    Module    `json:"main,omitzero"`     // The main module
 	Time    time.Time `json:"time,omitzero"`     // The modification time associated with Commit
